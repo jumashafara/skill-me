@@ -1,0 +1,30 @@
+{
+  "Geography": [
+    {"text": "What is the capital of Uganda?", "answer": "Kampala"},
+    {"text": "What is the longest river in Africa?", "answer": "Nile"},
+    {
+      "text": "Which is the largest ocean?",
+      "answer": "Pacific",
+      "choices": ["Atlantic", "Pacific", "Indian", "Arctic"]
+    },
+    {
+      "text": "Which continent is Egypt in?",
+      "answer": "Africa",
+      "choices": ["Asia", "Europe", "Africa", "South America"]
+    }
+  ],
+  "Python": [
+    {"text": "Which keyword defines a function?", "answer": "def"},
+    {"text": "Which built-in function returns the length of a list?", "answer": "len"},
+    {
+      "text": "Which type stores key-value pairs?",
+      "answer": "dict",
+      "choices": ["list", "tuple", "set", "dict"]
+    },
+    {
+      "text": "What does 7 // 2 give?",
+      "answer": "3",
+      "choices": ["3", "3.5", "4", "1"]
+    }
+  ]
+}
